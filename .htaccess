@@ -1,0 +1,17 @@
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /GRP6/
+
+    # Allow Apache to serve existing files directly
+    RewriteCond %{REQUEST_FILENAME} -f
+    RewriteRule ^ - [L]
+
+    # Allow the public directory
+    RewriteCond %{REQUEST_URI} ^/GRP6/public/
+    RewriteRule ^ - [L]
+
+    # Send all other requests to public/index.php
+    RewriteRule ^(.*)$ public/index.php [L,QSA]
+</IfModule>

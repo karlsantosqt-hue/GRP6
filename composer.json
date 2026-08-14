@@ -1,0 +1,13 @@
+{
+  "name": "grp6/fleetops-system",
+  "description": "Laravel-style Fleet Management Dashboard skeleton",
+  "type": "project",
+  "require": {
+    "php": "^8.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    }
+  }
+}
